@@ -1,0 +1,3 @@
+Name,Balance,LoanAmount,CardStatus,Transactions,Phone
+Fictional Customer One,5000,1000,Active,Demo deposit,0000000000
+Fictional Customer Two,2500,0,Blocked,Demo withdrawal,0000000000
