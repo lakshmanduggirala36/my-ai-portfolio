@@ -16,4 +16,4 @@ python -m streamlit run app.py
 
 Dataset: [data/attractions.csv](data/attractions.csv). Test plan: [test-log.md](test-log.md). **The tests in that log are all marked Not run.** Fees, opening days and durations in the dataset are demonstration values, not verified current travel information.
 
-The original source repository remains available independently and unchanged.
+The original source repository remains available independently; both copies include the same tested validation fix. [Live Streamlit application](https://ai-21-travel-itinerary-planner-6ntc498cltyqwdtkbz3ykx.streamlit.app/) loaded on 17 Dec 2026, but generation failed because the Groq secret is missing. See [actual verification](verification-2026-12-17.md).

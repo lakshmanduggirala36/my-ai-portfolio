@@ -12,7 +12,7 @@ A basic banking support demonstration needs to answer banking questions using su
 4. Available employee slots are filtered by Pandas. Callback requests remain in the current Streamlit session only.
 
 ## Run locally
-Install `python -m pip install streamlit pandas groq`. Prepare **fictional** `customers.csv` and `bank_employees.csv` with the columns described in `bank.py`; the files are not yet in this folder. From this folder, run `python -m streamlit run bank.py`, enter your own Groq API key in the sidebar, and use fictional data.
+Install `python -m pip install streamlit pandas groq`. The included `customers.csv` and `bank_employees.csv` contain **fictional** demo records. From this folder, run `python -m streamlit run bank.py`, enter your own Groq API key in the sidebar, and use fictional data.
 
 ## Evidence status
 See [evidence.md](evidence.md) for test scenarios, sample-input requirements, improvement plan, risks, and items **not verified yet**.

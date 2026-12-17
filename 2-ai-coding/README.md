@@ -15,3 +15,6 @@ A targeted pre-fix test using the original function logic **failed** as expected
 After the fix, **9 of 9 isolated Python function-level tests passed**, with **0 failures**, on 2026-12-16. These tests covered CSV loading and validation, employee availability and customer-context construction.
 
 See [test-results.md](../4-ai-mini-project/test-results.md) for the test cases, environment, execution limitations and honest before/after evidence. The actual test program is [tests/test_bank.py](../4-ai-mini-project/tests/test_bank.py). This does **not** prove that the entire Streamlit app or Groq integration works.
+
+## Additional verified AI-assisted coding work
+See [AI-written patch and reproducible regression evidence](ai-coding-evidence.md) for the travel planner and independent bank path recheck on 17 December 2026.
